@@ -21,6 +21,15 @@ public class Student {
 		this.course = course;
 		this.totalFee = totalFee;
 	}
+	public int getId() {
+		return id;
+	}
+	public double getTotalFee() {
+		return totalFee;
+	}
+	public double getFeePaid() {
+		return feePaid;
+	}
 	public String getName() {
 		return name;
 	}
